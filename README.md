@@ -1,1 +1,1 @@
-# premium1
+capacitor.config.json
