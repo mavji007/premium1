@@ -1,1 +1,1 @@
-capacitor.config.json
+package.json
